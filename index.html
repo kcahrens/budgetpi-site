@@ -17,7 +17,7 @@
 <body>
 <main>
 <h1>BudgetPi Privacy Policy</h1>
-<p class="updated">Effective December 12, 2026</p>
+<p class="updated">Effective December 22, 2026</p>
 
 <p>BudgetPi is a household budgeting app for iPhone. The developer runs no servers for it and cannot see your data.</p>
 
@@ -27,13 +27,16 @@
 <h2>Where your data is stored</h2>
 <ul>
   <li><strong>On your device.</strong> Accounts, transactions, budgets, receipts and attachments are stored in the app's own storage on your iPhone.</li>
-  <li><strong>In your iCloud, if you choose iCloud Sync.</strong> BudgetPi syncs through your own iCloud account using Apple CloudKit. Apple stores this data under its <a href="https://www.apple.com/legal/privacy/">privacy policy</a>. In Local Mode and Demo Mode, nothing leaves your device.</li>
+  <li><strong>In your iCloud, if you choose iCloud Sync.</strong> BudgetPi syncs through your own iCloud account using Apple CloudKit. Apple stores this data under its <a href="https://www.apple.com/legal/privacy/">privacy policy</a>. In Local Mode and Demo Mode, your data stays on your device, apart from the optional bank connection and Apple Intelligence uses described below.</li>
   <li><strong>With people you invite.</strong> If you share your household through iCloud, the people you invite can see and edit that household's data. You can stop sharing at any time.</li>
 </ul>
 
 <h2>Bank connection (optional)</h2>
 <p>If you connect a SimpleFIN Bridge account, your iPhone talks to SimpleFIN directly to download balances and transactions. That traffic never passes through the developer. SimpleFIN handles it under its own privacy policy. The access link is kept on your device and, with iCloud Sync, in your iCloud using CloudKit's encrypted fields.</p>
 <p>With iCloud Sync, your household's iCloud data also lists the devices that use BudgetPi: each device's name, type, owner, when it was last seen, and whether Apple Intelligence is ready on it. Members of your household can see this list. It decides which device contacts SimpleFIN, and it is never sent to SimpleFIN or the developer.</p>
+
+<h2>Apple Intelligence (optional)</h2>
+<p>On a device with Apple Intelligence turned on, Apple's models sort your new bank transactions into your categories. This is on by default. After a bank sync on iOS 27 and macOS 27, BudgetPi may send a request to Apple's <a href="https://security.apple.com/blog/private-cloud-compute/">Private Cloud Compute</a> to choose a category. A request contains the transaction's date, amount, bank description, account name and the card's last four digits, and what your household has recorded that helps sort it: your category names, how you filed that merchant before (how many times, how often, the last date, and the smallest, usual and largest amounts), any corrections you made with their dates, amounts and the reason you gave, the names of other merchants you use and where you filed them, what that card and account usually pay for, and related category notes, receipt text, savings goals and budget amounts. Apple says it uses this data only to answer the request, doesn't store it, and can't see it. Otherwise sorting runs on your device. To stop these requests and the sorting after each bank sync, turn off Presort with Apple Intelligence on that device. If your household uses Only use devices with Apple Intelligence, turn that off first.</p>
 
 <h2>Photos, files and Face ID</h2>
 <p>Receipt text recognition runs on your device. Photos and files you attach stay in BudgetPi's storage and, with iCloud Sync, in your iCloud. Face ID is handled entirely by iOS; BudgetPi never receives your biometric data.</p>
