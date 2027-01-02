@@ -17,7 +17,7 @@
 <body>
 <main>
 <h1>BudgetPi Privacy Policy</h1>
-<p class="updated">Effective December 27, 2026</p>
+<p class="updated">Effective January 1, 2027</p>
 
 <p>BudgetPi is a household budgeting app for iPhone, iPad and Mac. The developer runs no servers for it and cannot see your data.</p>
 
@@ -26,7 +26,7 @@
 
 <h2>Where your data is stored</h2>
 <ul>
-  <li><strong>On your device.</strong> Accounts, transactions, budgets, receipts and attachments are stored in the app's own storage on your iPhone, iPad or Mac.</li>
+  <li><strong>On your device.</strong> Accounts, transactions, budgets, receipts, attachments and any HSA records you add are stored in the app's own storage on your iPhone, iPad or Mac.</li>
   <li><strong>In your iCloud, if you choose iCloud Sync.</strong> BudgetPi syncs through your own iCloud account using Apple CloudKit. Apple stores this data under its <a href="https://www.apple.com/legal/privacy/">privacy policy</a>. In Local Mode and Demo Mode, your data stays on your device, apart from the optional bank connection and Apple Intelligence uses described below.</li>
   <li><strong>With people you invite.</strong> If you share your household through iCloud, the people you invite can see and edit that household's data. You can stop sharing at any time.</li>
 </ul>
@@ -35,8 +35,13 @@
 <p>If you connect a SimpleFIN Bridge account, your device talks to SimpleFIN directly to download balances and transactions. That traffic never passes through the developer. SimpleFIN handles it under its own privacy policy. The access link is kept on your device and, with iCloud Sync, in your iCloud using CloudKit's encrypted fields.</p>
 <p>With iCloud Sync, your household's iCloud data also lists the devices that use BudgetPi: each device's name and earlier names, type, owner, when it was last seen, whether it was connected to power, and whether Apple Intelligence is ready on it. A transaction's history also names the device that made a change. For a device that syncs with your bank, it also says whether BudgetPi there is awake, asleep or closed. When you press Sync now, it notes which device asked, which device answered, and how the sync ended. Members of your household can see this, and can remove a device so that BudgetPi, once up to date there, stops working on it. To know a device again after you reinstall BudgetPi, it keeps two random numbers in that device's Keychain. They say nothing about you or the device, and they are also in the household's list of devices. The list decides which device contacts SimpleFIN and shows how a sync is going, and it is never sent to SimpleFIN or the developer.</p>
 
+<h2>HSA records (optional)</h2>
+<p>If you add a health savings account (HSA), BudgetPi stores what you enter about it: its name, provider, balance, opening date and website. It also stores which purchases you marked as HSA expenses, with the amount, the date of care and what you have paid back, and which deposits came from your HSA, with the expenses each one paid. If BudgetPi suggests that a transaction or a receipt might be a medical expense, it stores that suggestion, with an amount when there is one, and your answer if you say no. These records can show that a purchase was medical. They are kept with the rest of your household's data, so with iCloud Sync they are in your iCloud and members of your household can see them. BudgetPi has no fields for a patient, diagnosis or treatment. The item names BudgetPi reads from a receipt for a suggestion stay on the device that read it: they are not synced, and not part of its backups.</p>
+<p>The link to your HSA opens its website outside BudgetPi, under that site's own privacy policy. BudgetPi sends it none of your data and never asks for your sign-in.</p>
+
 <h2>Apple Intelligence (optional)</h2>
 <p>On a device with Apple Intelligence turned on, Apple's models sort your new transactions, from your bank or a CSV file, into your categories. This is on by default. After a bank sync or a CSV import on iOS 27 and macOS 27, BudgetPi may send a request to Apple's <a href="https://security.apple.com/blog/private-cloud-compute/">Private Cloud Compute</a> to choose a category. A request contains the transaction's date, amount, bank description, account name and the card's last four digits, and what your household has recorded that helps sort it: your category names, how you filed that merchant before (how many times, how often, the last date, and the smallest, usual and largest amounts), any corrections you made with their dates, amounts and the reason you gave, the names of other merchants you use and where you filed them, what that card and account usually pay for, and related category notes, receipt text, savings goals and budget amounts. Apple says it uses this data only to answer the request, doesn't store it, and can't see it. Otherwise sorting runs on your device. To stop these requests and the sorting after each bank sync or CSV import, turn off Presort with Apple Intelligence on that device. A bank's first import and the first CSV file in an empty account are still sorted then, only on your device. If your household uses Only use devices with Apple Intelligence, turn that off first.</p>
+<p>If you have added an HSA, Apple Intelligence may also suggest that a receipt or a new transaction is a medical expense. That runs only on your device, and your HSA records are not part of the requests described above. The suggestion itself is kept with your HSA records, as described there.</p>
 
 <h2>Photos, files and device lock</h2>
 <p>Receipt text recognition runs on your device. Photos and files you attach stay in BudgetPi's storage and, with iCloud Sync, in your iCloud. Face ID, Touch ID and your passcode or password are handled entirely by the operating system; BudgetPi never receives them.</p>
